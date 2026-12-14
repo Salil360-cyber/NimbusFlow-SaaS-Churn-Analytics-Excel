@@ -6,6 +6,8 @@ An Excel analysis of a subscription business: clean a messy customer file, then 
 
 ![Dashboard](docs/dashboard.png)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Problem
 A subscription company needs to know how healthy its customer base is: how much recurring revenue it earns, how many customers it loses, which customers and channels matter most, and how long new customers stay. The raw export could not be used as it was: duplicate customers, dates in three formats, impossible values and conflicting statuses.
 
